@@ -1,0 +1,5 @@
+{
+  "name": "VietOCR Table Extractor",
+  "description": "A powerful tool to extract tabular data from images and PDFs, specializing in Vietnamese text and blurry documents, with direct Excel export.",
+  "requestFramePermissions": []
+}
